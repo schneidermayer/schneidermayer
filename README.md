@@ -1,6 +1,7 @@
 # np im inet
 
 - 🥁 **[ChopFabrik](https://chopfabrik.com)** — Standalone / VST3 / AU sampler for drums and samples with editing, stem separation and much more.
+- 🧖 **[The Sauna Bible](https://sauna-bible.com/)** — my practical guide to sauna bathing, from the research on heat to choosing a sauna for your home
 - 🧲 **[Mac Taskbar](https://mac-taskbar.com)** — taskbar-style productivity for macOS
 - 😶‍🌫️ **[Emoji Picker for macOS](https://inndevs.com/emoji-picker-macos)** — fast, keyboard-first emoji picker
 - ⏱️ **[RESET](https://inndevs.com/reset/)** — offline abstinence and habit tracker for Android
