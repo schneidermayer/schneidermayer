@@ -13,6 +13,10 @@
 - ✂️ **[trimmeur](https://github.com/schneidermayer/trimmeur)** — Paste without indentation (useful for Codex – it's like Trimmy)
 - 🎨 **[Eclipse Dark Theme Color Scheme](https://github.com/schneidermayer/intellij-color-scheme-eclipse-dark-theme)** — IntelliJ plugin with 72k downloads
 
+## My app rewrites in fast
+
+- 💬 **[signal-lite](https://github.com/schneidermayer/signal-lite)** — minimal Signal-compatible terminal client in Rust, focused on performance and a small footprint
+
 ## Links
 
 - 🌐 https://schneidermayer.com
