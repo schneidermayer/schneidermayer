@@ -15,10 +15,10 @@
 
 ## My app rewrites in fast
 
-- 🖱️ **[MX Gesture](https://github.com/inndevs/mx-gesture)** — lightweight native macOS app for thumb gestures and scroll direction on the Logitech MX Master 3 and 3S
 - 💬 **[signal-lite](https://github.com/schneidermayer/signal-lite)** — minimal Signal-compatible terminal client in Rust, focused on performance and a small footprint
 - 📞 **[webex-lite](https://github.com/schneidermayer/webex-lite)** — fast, low-footprint native macOS Cisco Webex client in Swift
 - ⚡ **[teams-lite](https://github.com/schneidermayer/teams-lite)** — fast, low-footprint native macOS Microsoft Teams client in Swift
+- 🖱️ **[mx-keys-lite](https://github.com/inndevs/mx-gesture)** — lightweight native macOS app for thumb gestures and scroll direction on the Logitech MX Master 3 and 3S
 
 ## Links
 
