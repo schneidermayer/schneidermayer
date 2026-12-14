@@ -16,7 +16,7 @@
 - 💬 **[signal-lite](https://github.com/schneidermayer/signal-lite)** — minimal Signal-compatible terminal client in Rust, focused on performance and a small footprint
 - 📞 **[webex-lite](https://github.com/schneidermayer/webex-lite)** — fast, low-footprint native macOS Cisco Webex client in Swift
 - ⚡ **[teams-lite](https://github.com/schneidermayer/teams-lite)** — fast, low-footprint native macOS Microsoft Teams client in Swift
-- 🖱️ **[mx-keys-lite](https://github.com/inndevs/mx-gesture)** — lightweight native macOS app for thumb gestures and scroll direction on the Logitech MX Master 3 and 3S
+- 🖱️ **[mx-keys-lite](https://github.com/inndevs/mx-keys-lite)** — lightweight native macOS app for thumb gestures and scroll direction on the Logitech MX Master 3 and 3S
 - 🎛️ **[mikro-mk3-lite](https://github.com/schneidermayer/mikro-mk3-lite)** — free macOS MIDI driver for Maschine Mikro MK3 with configurable pads and controls
 
 ## My Book
