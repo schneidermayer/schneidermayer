@@ -17,6 +17,7 @@
 
 - 💬 **[signal-lite](https://github.com/schneidermayer/signal-lite)** — minimal Signal-compatible terminal client in Rust, focused on performance and a small footprint
 - 📞 **[webex-lite](https://github.com/schneidermayer/webex-lite)** — fast, low-footprint native macOS Cisco Webex client in Swift
+- ⚡ **[teams-lite](https://github.com/schneidermayer/teams-lite)** — fast, low-footprint native macOS Microsoft Teams client in Swift
 
 ## Links
 
