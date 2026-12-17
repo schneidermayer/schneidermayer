@@ -13,6 +13,7 @@
 
 ## My app rewrites in fast
 
+- 🟢 **[wahtsapp-lite](https://github.com/schneidermayer/wahtsapp-lite)** — WhatsApp, but fast
 - ⚡ **[teams-lite](https://github.com/schneidermayer/teams-lite)** — MS Teams, but fast
 - 💬 **[signal-lite](https://github.com/schneidermayer/signal-lite)** — Signal messenger, but fast
 - 📞 **[webex-lite](https://github.com/schneidermayer/webex-lite)** — WebEx, but fast
