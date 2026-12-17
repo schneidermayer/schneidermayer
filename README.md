@@ -23,12 +23,12 @@
 
 ## My Book
 
-- 🧖 **[The Sauna Bible](https://sauna-bible.com/)** — my practical guide to sauna bathing, includes all relevant research that is known to mankind
+<p><img src="icons/sauna-bible.png" width="40" height="40" align="absmiddle" alt="">&nbsp;&nbsp; <strong><a href="https://sauna-bible.com/">The Sauna Bible</a></strong> — my practical guide to sauna bathing, includes all relevant research that is known to mankind</p>
 
 ## Links
 
-- 🌐 https://schneidermayer.com
-- ✍️ [lp0fire.dev blog](https://lp0fire.dev/)
-- 🧪 https://inndevs.com
-- 💼 https://www.linkedin.com/in/schneidermayer/
-- 🧠 https://stackoverflow.com/users/2292766/hannes-schneidermayer
+<p><img src="icons/schneidermayer.png" width="40" height="40" align="absmiddle" alt="">&nbsp;&nbsp; <a href="https://schneidermayer.com">https://schneidermayer.com</a></p>
+<p><img src="icons/lp0fire.png" width="40" height="40" align="absmiddle" alt="">&nbsp;&nbsp; <a href="https://lp0fire.dev/">lp0fire.dev blog</a></p>
+<p><img src="icons/inndevs.png" width="40" height="40" align="absmiddle" alt="">&nbsp;&nbsp; <a href="https://inndevs.com">https://inndevs.com</a></p>
+<p><img src="icons/linkedin.png" width="40" height="40" align="absmiddle" alt="">&nbsp;&nbsp; <a href="https://www.linkedin.com/in/schneidermayer/">https://www.linkedin.com/in/schneidermayer/</a></p>
+<p><img src="icons/stackoverflow.png" width="40" height="40" align="absmiddle" alt="">&nbsp;&nbsp; <a href="https://stackoverflow.com/users/2292766/hannes-schneidermayer">https://stackoverflow.com/users/2292766/hannes-schneidermayer</a></p>
