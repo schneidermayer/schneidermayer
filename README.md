@@ -13,7 +13,7 @@
 
 ## My app rewrites in fast
 
-- <img src="icons/wahtsapp-fast.png" width="22" height="22" align="absmiddle" alt=""> **[wahtsapp-fast](https://github.com/schneidermayer/wahtsapp-fast)** — WhatsApp, but fast
+- <img src="icons/whatsapp-fast.png" width="22" height="22" align="absmiddle" alt=""> **[whatsapp-fast](https://github.com/schneidermayer/whatsapp-fast)** — WhatsApp, but fast
 - <img src="icons/teams-fast.png" width="22" height="22" align="absmiddle" alt=""> **[teams-fast](https://github.com/schneidermayer/teams-fast)** — MS Teams, but fast
 - <img src="icons/signal-fast.png" width="22" height="22" align="absmiddle" alt=""> **[signal-fast](https://github.com/schneidermayer/signal-fast)** — Signal messenger, but fast
 - <img src="icons/webex-fast.png" width="22" height="22" align="absmiddle" alt=""> **[webex-fast](https://github.com/schneidermayer/webex-fast)** — WebEx, but fast
